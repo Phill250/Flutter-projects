@@ -8,7 +8,7 @@ enum AuthStatus{authenticated, unauthenticated}
 
 class AuthViewModel extends ChangeNotifier{
   late AuthApi _authApi;
-  User? user;
+ 
   String ? errorMessage;
   bool isLoading = false;
   static const String ACCESS_TOKEN_KEY = 'ACCESS_TOKEN_KEY';
